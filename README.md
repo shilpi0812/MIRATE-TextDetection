@@ -298,8 +298,8 @@ If you find MIRATE useful in your research, please cite:
 ```bibtex
 @article{mirate2026,
   title     = {MIRATE: Minesweeper-Inspired Risk-Aware Text-Region Expansion for Arbitrary-Shaped Scene Text Detection},
-  author    = {Shilpi and Anurag and others},
-  journal   = {IAENG},
+  author    = {Shilpi Goyal, Deepak Motwani},
+  journal   = {},
   year      = {2026}
 }
 ```
