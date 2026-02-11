@@ -1,4 +1,3 @@
-# MIRATE-TextDetection
 # MIRATE: Minesweeper-Inspired Risk-Aware Text-Region Expansion
 
 <p align="center">
